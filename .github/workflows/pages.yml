@@ -29,8 +29,6 @@ jobs:
           cp terms.html privacy.html legal.css .nojekyll _site/
       - name: Setup Pages
         uses: actions/configure-pages@v5
-        with:
-          enablement: true
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
